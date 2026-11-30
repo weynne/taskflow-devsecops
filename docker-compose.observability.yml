@@ -25,7 +25,7 @@ services:
     # Fixado na 3.5.x: a partir da 3.6 a imagem e distroless (so o binario
     # loki, sem shell nem wget) e o healthcheck abaixo deixa de executar; o
     # Loki nunca fica "healthy" e Promtail/Grafana nao sobem.
-    image: grafana/loki:3.5.5@sha256:31628519045e7f28692a7ae73b4a3fd293dccb425585ed5d16ceea3b5c9592e6
+    image: grafana/loki:3.7.11@sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e
     command: ["-config.file=/etc/loki/config.yml"]
     user: "10001:10001"
     # So no loopback: permite consultas LogQL por curl/logcli no plano B da demo.
